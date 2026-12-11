@@ -1,0 +1,7 @@
+# Direct dependencies from the original local environment.
+# Install SWIG first if Box2D needs to be compiled (see README).
+gymnasium[box2d]==1.4.0
+stable-baselines3==2.9.2
+torch==2.15.0
+numpy==2.5.5
+tensorboard==2.22.0
